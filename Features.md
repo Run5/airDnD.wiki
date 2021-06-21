@@ -2,6 +2,7 @@
 
 # **MVP Features**
 ### Sessions
+A user should be able to host a session that other users can sign up for.
 * Host (int: host_id)
 * Description (string)
 * Location (string)
