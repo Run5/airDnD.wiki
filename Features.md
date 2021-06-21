@@ -12,7 +12,7 @@ A user should be able to host a session that other users can sign up for.
 * Users can sign up.
 * Existing users can log in.
 ### Bookings
-* Logged-in users can host sessions.
+* Logged-in users can sign up for hosted sessions that have room.
 ### Reviews
 * Logged-in users should be able to leave a review about a session or host.
 
