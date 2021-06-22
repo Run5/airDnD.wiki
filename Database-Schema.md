@@ -4,7 +4,6 @@
 | Column Name    | Data Type | Details               |
 |----------------|-----------|-----------------------|
 | id             | INTEGER   | NOT NULL, PRIMARY KEY |
-| host_id        | INTEGER   | NOT NULL, FOREIGN KEY |
 | description    | TEXT      |                       |
 | location       | STRING    |                       |
 | party_max_size | INTEGER   | NOT NULL              |
@@ -13,7 +12,6 @@
 | created_at     | DATETIME  | NOT NULL              |
 | updated_at     | DATETIME  | NOT NULL              |
 
-* References hosts.id
 * Referenced by bookings.session_id, party_members.session_id, reviews.session_id, hosts.session_id
 
 # hosts
@@ -26,7 +24,6 @@
 | updated_at  | DATETIME  | NOT NULL              |
 
 * References sessions.id, users.id
-* Referenced by sessions.host_id
 
 # users
 | Column Name    | Data Type      | Details                 |
