@@ -4,8 +4,10 @@
 | Column Name    | Data Type | Details               |
 |----------------|-----------|-----------------------|
 | id             | INTEGER   | NOT NULL, PRIMARY KEY |
+| host_id        | INTEGER   | NOT NULL              |
 | description    | TEXT      |                       |
 | location       | STRING    |                       |
+| map            | STRING    | NOT NULL              |
 | party_max_size | INTEGER   | NOT NULL              |
 | public         | BOOLEAN   | NOT NULL              |
 | in_person      | BOOLEAN   | NOT NULL              |
