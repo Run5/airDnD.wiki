@@ -19,7 +19,7 @@ A user should be able to host a session that other users can sign up for with ch
 A logged-in user can view a profile page and create, edit, and remove characters that can then be signed up with on sessions.
 
 ### Bookings
-* Logged-in users can sign up and un-sign up for sessions, provided there is room.
+Logged-in users can sign up and un-sign up for sessions, provided there is room.
 
 # **Bonus Features**
 
