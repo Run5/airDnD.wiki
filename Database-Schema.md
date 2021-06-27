@@ -48,6 +48,8 @@
 | id          | INTEGER   | NOT NULL, PRIMARY KEY |
 | name        | STRING    | NOT NULL              |
 | user_id     | INTEGER   | NOT NULL, FOREIGN KEY |
+| race        | STRING    | NOT NULL              |
+| class       | STRING    | NOT NULL              |
 | level       | INTEGER   | NOT NULL              |
 | created_at  | DATETIME  | NOT NULL              |
 | updated_at  | DATETIME  | NOT NULL              |
