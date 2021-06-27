@@ -16,16 +16,6 @@
 
 * Referenced by bookings.session_id, party_members.session_id, reviews.session_id, hosts.session_id
 
-# hosts
-| Column Name | Data Type | Details               |
-|-------------|-----------|-----------------------|
-| id          | INTEGER   | NOT NULL, PRIMARY KEY |
-| user_id     | INTEGER   | NOT NULL, FOREIGN KEY |
-| session_id  | INTEGER   | NOT NULL, FOREIGN KEY |
-| created_at  | DATETIME  | NOT NULL              |
-| updated_at  | DATETIME  | NOT NULL              |
-
-* References sessions.id, users.id
 
 # users
 | Column Name    | Data Type      | Details                 |
@@ -39,30 +29,6 @@
 
 * Referenced by hosts.user_id, reviews.user_id, characters.user_id 
 
-# bookings
-| Column Name | Data Type | Details               |
-|-------------|-----------|-----------------------|
-| id          | INTEGER   | NOT NULL, PRIMARY KEY |
-| session_id  | INTEGER   | NOT NULL, FOREIGN KEY |
-| day         | DATE      | NOT NULL              |
-| time        | TIME      | NOT NULL              |
-| weekly      | BOOLEAN   | NOT NULL              |
-| created_at  | DATETIME  | NOT NULL              |
-| updated_at  | DATETIME  | NOT NULL              |
-
-* References sessions.id
-
-# reviews
-| Column Name | Data Type | Details               |
-|-------------|-----------|-----------------------|
-| id          | INTEGER   | NOT NULL, PRIMARY KEY |
-| review      | TEXT      | NOT NULL              |
-| user_id     | INTEGER   | NOT NULL, FOREIGN KEY |
-| session_id  | INTEGER   | NOT NULL, FOREIGN KEY |
-| created_at  | DATETIME  | NOT NULL              |
-| updated_at  | DATETIME  | NOT NULL              |
-
-* References users.id, sessions.id
 
 # party_members
 | Column Name | Data Type | Details               |
@@ -74,6 +40,7 @@
 | updated_at  | DATETIME  | NOT NULL              |
 
 * References characters.id, sessions.id
+
 
 # characters
 | Column Name | Data Type | Details               |
@@ -87,3 +54,30 @@
 
 * References users.id
 * Referenced by party_members.character_id
+
+
+# reviews
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | INTEGER   | NOT NULL, PRIMARY KEY |
+| review      | TEXT      | NOT NULL              |
+| user_id     | INTEGER   | NOT NULL, FOREIGN KEY |
+| session_id  | INTEGER   | NOT NULL, FOREIGN KEY |
+| created_at  | DATETIME  | NOT NULL              |
+| updated_at  | DATETIME  | NOT NULL              |
+
+* References users.id, sessions.id
+
+
+# bookings
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | INTEGER   | NOT NULL, PRIMARY KEY |
+| session_id  | INTEGER   | NOT NULL, FOREIGN KEY |
+| day         | DATE      | NOT NULL              |
+| time        | TIME      | NOT NULL              |
+| weekly      | BOOLEAN   | NOT NULL              |
+| created_at  | DATETIME  | NOT NULL              |
+| updated_at  | DATETIME  | NOT NULL              |
+
+* References sessions.id
